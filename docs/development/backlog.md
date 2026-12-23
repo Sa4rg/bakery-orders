@@ -57,6 +57,8 @@ M9 — First Public Demo / Release
 
 **Objective:** Establish a reproducible and testable development environment.
 
+**Status:** DONE
+
 ## M0-001 — Initialize Frontend
 
 Create:
@@ -162,6 +164,8 @@ Database and E2E CI may be introduced incrementally as infrastructure becomes av
 
 **Objective:** Establish the security boundary before business data is exposed.
 
+**Status:** DONE
+
 Related stories:
 
 ```text
@@ -253,6 +257,8 @@ Prove CUSTOMER cannot access unrelated Business data.
 
 **Objective:** Provide the product data required for customer ordering.
 
+**Status:** DONE, except M2-008 (DEFERRED)
+
 Related stories:
 
 ```text
@@ -309,6 +315,8 @@ KITCHEN must not gain arbitrary product mutation permissions.
 
 ## M2-008 — Product Images
 
+**Status:** DEFERRED
+
 Add Storage integration when required by the catalog UI.
 
 ### M2 Acceptance Criteria
@@ -324,6 +332,8 @@ Add Storage integration when required by the catalog UI.
 # 7. M3 — Customer Ordering
 
 **Objective:** Deliver the first major customer workflow.
+
+**Status:** DONE
 
 Related stories:
 
@@ -457,6 +467,8 @@ At this milestone, a complete new Order exists securely in PostgreSQL.
 
 **Objective:** Make newly created orders operationally useful.
 
+**Status:** DONE
+
 Related stories:
 
 ```text
@@ -552,6 +564,8 @@ Both complete and partial fulfillment work.
 # 9. M5 — Tracking & Delivery
 
 **Objective:** Complete the primary end-to-end lifecycle.
+
+**Status:** DONE
 
 Related stories:
 
@@ -982,21 +996,31 @@ The corresponding acceptance criteria and required tests must also pass.
 
 # 19. Current Project Position
 
-At the end of Sprint 0 documentation:
-
 ```text
-Product Definition     DONE
-Domain Definition      DONE
-Architecture Definition DONE
-Quality Definition     DONE
-Development Process    DONE
-Implementation         NOT STARTED
+Product Definition       DONE
+Domain Definition        DONE
+Architecture Definition  DONE
+Quality Definition       DONE
+Development Process      DONE
+
+M0 — Project Foundation          DONE
+M1 — Identity & Authorization    DONE
+M2 — Catalog                     DONE (M2-008 Product Images DEFERRED)
+M3 — Customer Ordering           DONE
+M4 — Kitchen Production          DONE
+M5 — Tracking & Delivery         DONE
+M6 — Management                  TODO
+M7 — History & Repeat Order      TODO
+M8 — Hardening                   TODO
+M9 — First Public Demo / Release TODO
 ```
 
-The next step after project-agent documentation is to begin:
+The primary end-to-end lifecycle (create, prepare, dispatch, confirm receipt) is implemented.
+
+The next step is to begin:
 
 ```text
-M0 — Project Foundation
+M6 — Management
 ```
 
 ---
